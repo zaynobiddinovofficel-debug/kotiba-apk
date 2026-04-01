@@ -1,0 +1,563 @@
+-- Merging decision tree log ---
+application
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:17:5-101:19
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:17:5-101:19
+MERGED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\8e5bbaf60f7c561124aaecba35a51e5b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\8e5bbaf60f7c561124aaecba35a51e5b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+	android:requestLegacyExternalStorage
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:22:9-53
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:18:9-34
+	android:icon
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:20:9-43
+	android:allowBackup
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:23:9-35
+	android:usesCleartextTraffic
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:21:9-45
+	android:name
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:19:9-42
+manifest
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:2:1-103:12
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:2:1-103:12
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:2:1-103:12
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:2:1-103:12
+MERGED from [:android_alarm_manager_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\android_alarm_manager_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:just_audio] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\just_audio\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:audio_session] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\audio_session\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-9:12
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-10:12
+MERGED from [:path_provider_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\path_provider_android\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:permission_handler_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\permission_handler_android\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:record_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\record_android\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-9:12
+MERGED from [:shared_preferences_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\shared_preferences_android\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [:sqlite3_flutter_libs] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\sqlite3_flutter_libs\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\659ce004ef9be9eaeb50740f6ae24426\transformed\preference-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\next nout\.gradle\caches\transforms-3\6510793fa49d2440fe96537da452ad1a\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\next nout\.gradle\caches\transforms-3\c19ca7efaa65d91043068230b545af39\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media:media:1.7.0] C:\Users\next nout\.gradle\caches\transforms-3\6535b3c549b20e81676976b6b7d21708\transformed\media-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-extractor:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\02f8e4a8ed25b85b17c15915a060a883\transformed\jetified-media3-extractor-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\9fff0ead1fa01ed031d5a9089bd55a5b\transformed\jetified-media3-container-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\0238ee40e9742c9b3cea5537fd6b8ad5\transformed\jetified-media3-datasource-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\20e87f7c5b261239cdd51f9766912b23\transformed\jetified-media3-decoder-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\9e7a975a44c53e985bb0f91eacc4ffc1\transformed\jetified-media3-database-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\1c9c971b8e9c33c3ea6f29b964b4858c\transformed\jetified-media3-common-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer-dash:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\f366f12e2123d165e59e822127a26505\transformed\jetified-media3-exoplayer-dash-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer-hls:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\476b7a677654be2f7f946549316f5ab8\transformed\jetified-media3-exoplayer-hls-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer-smoothstreaming:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\fbabd58105d9b941ef747010ce97ad60\transformed\jetified-media3-exoplayer-smoothstreaming-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\ccff8616b7ee9961929fcbaa9a453373\transformed\jetified-media3-exoplayer-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\525193bbbc31e4b4ba5b5ba96c70a055\transformed\recyclerview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\2da23c0dbecf28d3fe7c96610de08162\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\bcf5e153828713e8c3c229e2675532fe\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.window:window-java:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\f61bb70f40e1a497afea99733e55d8dc\transformed\jetified-window-java-1.2.0\AndroidManifest.xml:17:1-21:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\18acdb3b066e22618601e86f2e7fafc3\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\a2fa91bbcdc98047fb9750660cdfdb6d\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] C:\Users\next nout\.gradle\caches\transforms-3\686b05e11b5e8c81f57aba446d6e06f4\transformed\jetified-fragment-ktx-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.7.1] C:\Users\next nout\.gradle\caches\transforms-3\00c37ed24545be4c5f0548087bd05c18\transformed\fragment-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.1] C:\Users\next nout\.gradle\caches\transforms-3\8c1f33168ec941bf1e868c5de2e8b301\transformed\jetified-activity-ktx-1.8.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.1] C:\Users\next nout\.gradle\caches\transforms-3\35058856d572ecfc5e74137878e160b8\transformed\jetified-activity-1.8.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\10e4f4bd217906b42b485b72776c40a5\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\e1c34b5e86585dc8cc9b01acac1802a7\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\bcc9e5b39cdd15f14b27a7bf77008f6f\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\a6ec5320f5edb1d10562c8b50c69977d\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\9ce6c8d307a9c2758e976ba6b92af4d1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1e59b1dd8435d55ee95d3f5c534a42b5\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\4b690236dcd5025073ed33a9ceda9d0f\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\cae5a6976251cedbeb62bf011d17be03\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\a5d2e6488d8035f4f12e7130886cdb63\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\d5585cb952ac4b00be2ce31b6c06fdbc\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\65861f0d552c64272feb7a9a6d48ff9f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\e1e9c49000584c9e2bc8261a27718166\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\92765cf98996b37928227df816731260\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\5ef538939691e068d9b477b632dabb27\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\8c83e60eecc964cf939f80f4746b3a98\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\06a16fec44d11e2c0bfc0727446107c6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\e8905fe959dea59667ccb8e42eb99b68\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\e90685dc1ebf239898666aa36a759ba5\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\b663518a7e0e7a099f02102e4f5d4d6f\transformed\transition-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\b49bf394c10121b4781af5838d8911f5\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\acaf45878f02f31a8457bda821e60bcc\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\c957868db3837b84ef9f1a528e4b6cc6\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\ae5859751ebe0f2fa16c9d5d0372dc74\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\8e5bbaf60f7c561124aaecba35a51e5b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\next nout\.gradle\caches\transforms-3\7f423e79bb6f401b6b072885468d73b4\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\a4e80a94dc76f0991a7553fb3fe104fe\transformed\jetified-datastore-preferences-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\85925e8da9efe68a7d8fc0269ef27d7a\transformed\jetified-datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\df6ea4515e907d54ec369a33f1bc472c\transformed\jetified-datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\e3a7d9149992508a302050fe94f5d9e9\transformed\jetified-datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\feaaa8e4d3c090ef4a6310f413825e35\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\next nout\.gradle\caches\transforms-3\639cc2ca0a002c3e61421cd5c4bfa9c3\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\18a7dfe9bcbe82b14ef423b416ba09d5\transformed\jetified-core-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\1f3a16bfc92797d73bac1906e427bfd5\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\d7eb0492b1a3f75eb3c982c092f51059\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\784f5bcca9dc2f54e21b78664a397ebd\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\next nout\.gradle\caches\transforms-3\c9571b7c9b9bb490378e3a8ab85d542a\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\next nout\.gradle\caches\transforms-3\19ee69eed84d48608f6b399b57324196\transformed\multidex-2.0.1\AndroidManifest.xml:17:1-22:12
+MERGED from [eu.simonbinder:sqlite3-native-library:3.52.0] C:\Users\next nout\.gradle\caches\transforms-3\7179359181f8862b5849b94f53d345c3\transformed\jetified-sqlite3-native-library-3.52.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] C:\Users\next nout\.gradle\caches\transforms-3\54bf42e1b78d9894ba90de2a5b88ec32\transformed\jetified-relinker-1.4.5\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:5:5-66
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:6:5-80
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:6:22-78
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:7:5-78
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:8:5-73
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:8:22-71
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:9:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:10:5-86
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:10:22-84
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:11:5-76
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:8:5-77
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:8:5-77
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:11:22-74
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:12:5-70
+MERGED from [:record_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\record_android\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-71
+MERGED from [:record_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\record_android\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-71
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:12:22-68
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:13:5-65
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-66
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-66
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:13:22-63
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:14:5-67
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:14:22-65
+activity#com.kotiba.kotiba_ai.MainActivity
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:26:9-41:20
+	android:launchMode
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:29:13-43
+	android:hardwareAccelerated
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:32:13-47
+	android:windowSoftInputMode
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:33:13-55
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:28:13-36
+	android:configChanges
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:31:13-163
+	android:theme
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:30:13-47
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:27:13-41
+meta-data#io.flutter.embedding.android.NormalTheme
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:34:13-36:56
+	android:resource
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:36:17-54
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:35:17-72
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:37:13-40:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:38:17-68
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:38:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:39:17-76
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:39:27-74
+meta-data#flutterEmbedding
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:44:9-46:32
+	android:value
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:46:13-30
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:45:13-44
+receiver#com.kotiba.kotiba_ai.BootReceiver
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:49:9-58:20
+	android:enabled
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:52:13-35
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:51:13-36
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:50:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:53:13-57:29
+	android:priority
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:53:28-50
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:54:17-78
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:54:25-76
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:55:17-83
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:55:25-81
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:56:17-81
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:56:25-79
+receiver#dev.fluttercommunity.plus.androidalarmmanager.AlarmBroadcastReceiver
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:61:9-63:39
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:63:13-37
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:62:13-96
+service#dev.fluttercommunity.plus.androidalarmmanager.AlarmService
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:66:9-69:71
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:68:13-37
+	android:permission
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:69:13-69
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:67:13-86
+receiver#com.kotiba.kotiba_ai.AlarmReceiver
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:72:9-78:20
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:74:13-37
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:73:13-42
+intent-filter#action:name:com.kotiba.kotiba_ai.ALARM_FIRED
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:75:13-77:29
+action#com.kotiba.kotiba_ai.ALARM_FIRED
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:76:17-74
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:76:25-72
+receiver#com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:81:9-83:39
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:83:13-37
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:82:13-97
+receiver#com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:84:9-93:20
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:86:13-36
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:85:13-101
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.QUICKBOOT_POWERON+action:name:com.htc.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:87:13-92:29
+action#com.htc.intent.action.QUICKBOOT_POWERON
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:91:17-81
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:91:25-79
+service#com.dexterous.flutterlocalnotifications.ForegroundService
+ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:96:9-99:43
+	android:exported
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:98:13-37
+	android:stopWithTask
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:99:13-41
+	android:name
+		ADDED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:97:13-85
+uses-sdk
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+MERGED from [:android_alarm_manager_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\android_alarm_manager_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:android_alarm_manager_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\android_alarm_manager_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:just_audio] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\just_audio\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:just_audio] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\just_audio\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:audio_session] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\audio_session\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:audio_session] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\audio_session\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:flutter_local_notifications] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\flutter_local_notifications\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\path_provider_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\path_provider_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:permission_handler_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\permission_handler_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:permission_handler_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\permission_handler_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:record_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\record_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:record_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\record_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\shared_preferences_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\shared_preferences_android\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:sqlite3_flutter_libs] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\sqlite3_flutter_libs\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [:sqlite3_flutter_libs] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\sqlite3_flutter_libs\intermediates\merged_manifest\debug\AndroidManifest.xml:5:5-44
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\659ce004ef9be9eaeb50740f6ae24426\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\659ce004ef9be9eaeb50740f6ae24426\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\next nout\.gradle\caches\transforms-3\6510793fa49d2440fe96537da452ad1a\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\next nout\.gradle\caches\transforms-3\6510793fa49d2440fe96537da452ad1a\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\next nout\.gradle\caches\transforms-3\c19ca7efaa65d91043068230b545af39\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\next nout\.gradle\caches\transforms-3\c19ca7efaa65d91043068230b545af39\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\next nout\.gradle\caches\transforms-3\6535b3c549b20e81676976b6b7d21708\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] C:\Users\next nout\.gradle\caches\transforms-3\6535b3c549b20e81676976b6b7d21708\transformed\media-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-extractor:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\02f8e4a8ed25b85b17c15915a060a883\transformed\jetified-media3-extractor-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\02f8e4a8ed25b85b17c15915a060a883\transformed\jetified-media3-extractor-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\9fff0ead1fa01ed031d5a9089bd55a5b\transformed\jetified-media3-container-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\9fff0ead1fa01ed031d5a9089bd55a5b\transformed\jetified-media3-container-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\0238ee40e9742c9b3cea5537fd6b8ad5\transformed\jetified-media3-datasource-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\0238ee40e9742c9b3cea5537fd6b8ad5\transformed\jetified-media3-datasource-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\20e87f7c5b261239cdd51f9766912b23\transformed\jetified-media3-decoder-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\20e87f7c5b261239cdd51f9766912b23\transformed\jetified-media3-decoder-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\9e7a975a44c53e985bb0f91eacc4ffc1\transformed\jetified-media3-database-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\9e7a975a44c53e985bb0f91eacc4ffc1\transformed\jetified-media3-database-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\1c9c971b8e9c33c3ea6f29b964b4858c\transformed\jetified-media3-common-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\1c9c971b8e9c33c3ea6f29b964b4858c\transformed\jetified-media3-common-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-dash:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\f366f12e2123d165e59e822127a26505\transformed\jetified-media3-exoplayer-dash-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-dash:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\f366f12e2123d165e59e822127a26505\transformed\jetified-media3-exoplayer-dash-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-hls:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\476b7a677654be2f7f946549316f5ab8\transformed\jetified-media3-exoplayer-hls-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-hls:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\476b7a677654be2f7f946549316f5ab8\transformed\jetified-media3-exoplayer-hls-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-smoothstreaming:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\fbabd58105d9b941ef747010ce97ad60\transformed\jetified-media3-exoplayer-smoothstreaming-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer-smoothstreaming:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\fbabd58105d9b941ef747010ce97ad60\transformed\jetified-media3-exoplayer-smoothstreaming-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\ccff8616b7ee9961929fcbaa9a453373\transformed\jetified-media3-exoplayer-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\ccff8616b7ee9961929fcbaa9a453373\transformed\jetified-media3-exoplayer-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\525193bbbc31e4b4ba5b5ba96c70a055\transformed\recyclerview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\525193bbbc31e4b4ba5b5ba96c70a055\transformed\recyclerview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\2da23c0dbecf28d3fe7c96610de08162\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\2da23c0dbecf28d3fe7c96610de08162\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\bcf5e153828713e8c3c229e2675532fe\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\bcf5e153828713e8c3c229e2675532fe\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-java:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\f61bb70f40e1a497afea99733e55d8dc\transformed\jetified-window-java-1.2.0\AndroidManifest.xml:19:5-44
+MERGED from [androidx.window:window-java:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\f61bb70f40e1a497afea99733e55d8dc\transformed\jetified-window-java-1.2.0\AndroidManifest.xml:19:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\18acdb3b066e22618601e86f2e7fafc3\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\18acdb3b066e22618601e86f2e7fafc3\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\a2fa91bbcdc98047fb9750660cdfdb6d\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\a2fa91bbcdc98047fb9750660cdfdb6d\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] C:\Users\next nout\.gradle\caches\transforms-3\686b05e11b5e8c81f57aba446d6e06f4\transformed\jetified-fragment-ktx-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] C:\Users\next nout\.gradle\caches\transforms-3\686b05e11b5e8c81f57aba446d6e06f4\transformed\jetified-fragment-ktx-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] C:\Users\next nout\.gradle\caches\transforms-3\00c37ed24545be4c5f0548087bd05c18\transformed\fragment-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] C:\Users\next nout\.gradle\caches\transforms-3\00c37ed24545be4c5f0548087bd05c18\transformed\fragment-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] C:\Users\next nout\.gradle\caches\transforms-3\8c1f33168ec941bf1e868c5de2e8b301\transformed\jetified-activity-ktx-1.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] C:\Users\next nout\.gradle\caches\transforms-3\8c1f33168ec941bf1e868c5de2e8b301\transformed\jetified-activity-ktx-1.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.1] C:\Users\next nout\.gradle\caches\transforms-3\35058856d572ecfc5e74137878e160b8\transformed\jetified-activity-1.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.1] C:\Users\next nout\.gradle\caches\transforms-3\35058856d572ecfc5e74137878e160b8\transformed\jetified-activity-1.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\10e4f4bd217906b42b485b72776c40a5\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\10e4f4bd217906b42b485b72776c40a5\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\e1c34b5e86585dc8cc9b01acac1802a7\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\e1c34b5e86585dc8cc9b01acac1802a7\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\bcc9e5b39cdd15f14b27a7bf77008f6f\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\bcc9e5b39cdd15f14b27a7bf77008f6f\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\a6ec5320f5edb1d10562c8b50c69977d\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\a6ec5320f5edb1d10562c8b50c69977d\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\9ce6c8d307a9c2758e976ba6b92af4d1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\9ce6c8d307a9c2758e976ba6b92af4d1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1e59b1dd8435d55ee95d3f5c534a42b5\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1e59b1dd8435d55ee95d3f5c534a42b5\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\4b690236dcd5025073ed33a9ceda9d0f\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\4b690236dcd5025073ed33a9ceda9d0f\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\cae5a6976251cedbeb62bf011d17be03\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\cae5a6976251cedbeb62bf011d17be03\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\a5d2e6488d8035f4f12e7130886cdb63\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\a5d2e6488d8035f4f12e7130886cdb63\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\d5585cb952ac4b00be2ce31b6c06fdbc\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\next nout\.gradle\caches\transforms-3\d5585cb952ac4b00be2ce31b6c06fdbc\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\65861f0d552c64272feb7a9a6d48ff9f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\65861f0d552c64272feb7a9a6d48ff9f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\e1e9c49000584c9e2bc8261a27718166\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\e1e9c49000584c9e2bc8261a27718166\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\92765cf98996b37928227df816731260\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\92765cf98996b37928227df816731260\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\5ef538939691e068d9b477b632dabb27\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\5ef538939691e068d9b477b632dabb27\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\8c83e60eecc964cf939f80f4746b3a98\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\8c83e60eecc964cf939f80f4746b3a98\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\06a16fec44d11e2c0bfc0727446107c6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\06a16fec44d11e2c0bfc0727446107c6\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\e8905fe959dea59667ccb8e42eb99b68\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\e8905fe959dea59667ccb8e42eb99b68\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\e90685dc1ebf239898666aa36a759ba5\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\next nout\.gradle\caches\transforms-3\e90685dc1ebf239898666aa36a759ba5\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\b663518a7e0e7a099f02102e4f5d4d6f\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\b663518a7e0e7a099f02102e4f5d4d6f\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\b49bf394c10121b4781af5838d8911f5\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\b49bf394c10121b4781af5838d8911f5\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\acaf45878f02f31a8457bda821e60bcc\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\acaf45878f02f31a8457bda821e60bcc\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\c957868db3837b84ef9f1a528e4b6cc6\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\c957868db3837b84ef9f1a528e4b6cc6\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\ae5859751ebe0f2fa16c9d5d0372dc74\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\ae5859751ebe0f2fa16c9d5d0372dc74\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\8e5bbaf60f7c561124aaecba35a51e5b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\8e5bbaf60f7c561124aaecba35a51e5b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\next nout\.gradle\caches\transforms-3\7f423e79bb6f401b6b072885468d73b4\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\next nout\.gradle\caches\transforms-3\7f423e79bb6f401b6b072885468d73b4\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\a4e80a94dc76f0991a7553fb3fe104fe\transformed\jetified-datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\a4e80a94dc76f0991a7553fb3fe104fe\transformed\jetified-datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\85925e8da9efe68a7d8fc0269ef27d7a\transformed\jetified-datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\85925e8da9efe68a7d8fc0269ef27d7a\transformed\jetified-datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\df6ea4515e907d54ec369a33f1bc472c\transformed\jetified-datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\df6ea4515e907d54ec369a33f1bc472c\transformed\jetified-datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\e3a7d9149992508a302050fe94f5d9e9\transformed\jetified-datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\next nout\.gradle\caches\transforms-3\e3a7d9149992508a302050fe94f5d9e9\transformed\jetified-datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\feaaa8e4d3c090ef4a6310f413825e35\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\feaaa8e4d3c090ef4a6310f413825e35\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\next nout\.gradle\caches\transforms-3\639cc2ca0a002c3e61421cd5c4bfa9c3\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\next nout\.gradle\caches\transforms-3\639cc2ca0a002c3e61421cd5c4bfa9c3\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\18a7dfe9bcbe82b14ef423b416ba09d5\transformed\jetified-core-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\18a7dfe9bcbe82b14ef423b416ba09d5\transformed\jetified-core-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\1f3a16bfc92797d73bac1906e427bfd5\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\1f3a16bfc92797d73bac1906e427bfd5\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\d7eb0492b1a3f75eb3c982c092f51059\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\d7eb0492b1a3f75eb3c982c092f51059\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\784f5bcca9dc2f54e21b78664a397ebd\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\next nout\.gradle\caches\transforms-3\784f5bcca9dc2f54e21b78664a397ebd\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\next nout\.gradle\caches\transforms-3\c9571b7c9b9bb490378e3a8ab85d542a\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\next nout\.gradle\caches\transforms-3\c9571b7c9b9bb490378e3a8ab85d542a\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\next nout\.gradle\caches\transforms-3\19ee69eed84d48608f6b399b57324196\transformed\multidex-2.0.1\AndroidManifest.xml:20:5-43
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\next nout\.gradle\caches\transforms-3\19ee69eed84d48608f6b399b57324196\transformed\multidex-2.0.1\AndroidManifest.xml:20:5-43
+MERGED from [eu.simonbinder:sqlite3-native-library:3.52.0] C:\Users\next nout\.gradle\caches\transforms-3\7179359181f8862b5849b94f53d345c3\transformed\jetified-sqlite3-native-library-3.52.0\AndroidManifest.xml:5:5-44
+MERGED from [eu.simonbinder:sqlite3-native-library:3.52.0] C:\Users\next nout\.gradle\caches\transforms-3\7179359181f8862b5849b94f53d345c3\transformed\jetified-sqlite3-native-library-3.52.0\AndroidManifest.xml:5:5-44
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] C:\Users\next nout\.gradle\caches\transforms-3\54bf42e1b78d9894ba90de2a5b88ec32\transformed\jetified-relinker-1.4.5\AndroidManifest.xml:5:5-43
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] C:\Users\next nout\.gradle\caches\transforms-3\54bf42e1b78d9894ba90de2a5b88ec32\transformed\jetified-relinker-1.4.5\AndroidManifest.xml:5:5-43
+	android:targetSdkVersion
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-79
+MERGED from [androidx.media3:media3-common:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\1c9c971b8e9c33c3ea6f29b964b4858c\transformed\jetified-media3-common-1.4.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\1c9c971b8e9c33c3ea6f29b964b4858c\transformed\jetified-media3-common-1.4.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\ccff8616b7ee9961929fcbaa9a453373\transformed\jetified-media3-exoplayer-1.4.1\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.4.1] C:\Users\next nout\.gradle\caches\transforms-3\ccff8616b7ee9961929fcbaa9a453373\transformed\jetified-media3-exoplayer-1.4.1\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:7:22-76
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\next nout\.gradle\caches\transforms-3\e80ba19f76da9a0215ceb49062a37006\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.kotiba.kotiba_ai.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.kotiba.kotiba_ai.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

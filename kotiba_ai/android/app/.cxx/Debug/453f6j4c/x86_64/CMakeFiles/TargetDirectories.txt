@@ -1,0 +1,2 @@
+C:/Users/next nout/Desktop/kotiba-apk/kotiba_ai/android/app/.cxx/Debug/453f6j4c/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/next nout/Desktop/kotiba-apk/kotiba_ai/android/app/.cxx/Debug/453f6j4c/x86_64/CMakeFiles/rebuild_cache.dir

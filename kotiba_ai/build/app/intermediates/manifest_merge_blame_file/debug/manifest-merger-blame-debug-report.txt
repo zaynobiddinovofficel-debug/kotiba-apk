@@ -1,0 +1,299 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.kotiba.kotiba_ai.debug"
+4    android:versionCode="1"
+5    android:versionName="1.0.0-debug" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:5:5-66
+12-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:5:22-64
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:6:5-80
+13-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+14-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:7:5-78
+14-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:7:22-76
+15    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+15-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:8:5-73
+15-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:8:22-71
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:9:5-76
+16-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:9:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+17-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:10:5-86
+17-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:10:22-84
+18    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+18-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:11:5-76
+18-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:11:22-74
+19    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+19-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:12:5-70
+19-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:12:22-68
+20    <uses-permission android:name="android.permission.VIBRATE" />
+20-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:13:5-65
+20-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:13:22-63
+21    <uses-permission android:name="android.permission.WAKE_LOCK" />
+21-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:14:5-67
+21-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:14:22-65
+22    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+22-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:6:5-80
+22-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:6:22-78
+23    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+23-->[:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:7:5-79
+23-->[:connectivity_plus] C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\build\connectivity_plus\intermediates\merged_manifest\debug\AndroidManifest.xml:7:22-76
+24
+25    <permission
+25-->[androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+26        android:name="com.kotiba.kotiba_ai.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="com.kotiba.kotiba_ai.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+30
+31    <application
+32        android:name="android.app.Application"
+32-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:19:9-42
+33        android:allowBackup="true"
+33-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:23:9-35
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.13.1] C:\Users\next nout\.gradle\caches\transforms-3\75ddc9aa028c8cbb3f3967851e05d8c8\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+35        android:debuggable="true"
+36        android:extractNativeLibs="false"
+37        android:icon="@mipmap/ic_launcher"
+37-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:20:9-43
+38        android:label="Kotiba AI"
+38-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:18:9-34
+39        android:requestLegacyExternalStorage="false"
+39-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:22:9-53
+40        android:usesCleartextTraffic="false" >
+40-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:21:9-45
+41
+42        <!-- Main Activity -->
+43        <activity
+43-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:26:9-41:20
+44            android:name="com.kotiba.kotiba_ai.MainActivity"
+44-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:27:13-41
+45            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+45-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:31:13-163
+46            android:exported="true"
+46-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:28:13-36
+47            android:hardwareAccelerated="true"
+47-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:32:13-47
+48            android:launchMode="singleTop"
+48-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:29:13-43
+49            android:theme="@style/LaunchTheme"
+49-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:30:13-47
+50            android:windowSoftInputMode="adjustResize" >
+50-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:33:13-55
+51            <meta-data
+51-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:34:13-36:56
+52                android:name="io.flutter.embedding.android.NormalTheme"
+52-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:35:17-72
+53                android:resource="@style/NormalTheme" />
+53-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:36:17-54
+54
+55            <intent-filter>
+55-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:37:13-40:29
+56                <action android:name="android.intent.action.MAIN" />
+56-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:38:17-68
+56-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:38:25-66
+57
+58                <category android:name="android.intent.category.LAUNCHER" />
+58-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:39:17-76
+58-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:39:27-74
+59            </intent-filter>
+60        </activity>
+61
+62        <!-- Flutter plugin registrant -->
+63        <meta-data
+63-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:44:9-46:32
+64            android:name="flutterEmbedding"
+64-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:45:13-44
+65            android:value="2" />
+65-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:46:13-30
+66
+67        <!-- Boot Receiver -->
+68        <receiver
+68-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:49:9-58:20
+69            android:name="com.kotiba.kotiba_ai.BootReceiver"
+69-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:50:13-41
+70            android:enabled="true"
+70-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:52:13-35
+71            android:exported="true" >
+71-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:51:13-36
+72            <intent-filter android:priority="999" >
+72-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:53:13-57:29
+72-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:53:28-50
+73                <action android:name="android.intent.action.BOOT_COMPLETED" />
+73-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:54:17-78
+73-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:54:25-76
+74                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+74-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:55:17-83
+74-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:55:25-81
+75                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+75-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:56:17-81
+75-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:56:25-79
+76            </intent-filter>
+77        </receiver>
+78
+79        <!-- AlarmManager Alarm Receiver (android_alarm_manager_plus) -->
+80        <receiver
+80-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:61:9-63:39
+81            android:name="dev.fluttercommunity.plus.androidalarmmanager.AlarmBroadcastReceiver"
+81-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:62:13-96
+82            android:exported="false" />
+82-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:63:13-37
+83
+84        <!-- AlarmManager Service -->
+85        <service
+85-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:66:9-69:71
+86            android:name="dev.fluttercommunity.plus.androidalarmmanager.AlarmService"
+86-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:67:13-86
+87            android:exported="false"
+87-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:68:13-37
+88            android:permission="android.permission.BIND_JOB_SERVICE" />
+88-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:69:13-69
+89
+90        <!-- Custom AlarmReceiver -->
+91        <receiver
+91-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:72:9-78:20
+92            android:name="com.kotiba.kotiba_ai.AlarmReceiver"
+92-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:73:13-42
+93            android:exported="false" >
+93-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:74:13-37
+94            <intent-filter>
+94-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:75:13-77:29
+95                <action android:name="com.kotiba.kotiba_ai.ALARM_FIRED" />
+95-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:76:17-74
+95-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:76:25-72
+96            </intent-filter>
+97        </receiver>
+98
+99        <!-- Notification receiver for flutter_local_notifications -->
+100        <receiver
+100-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:81:9-83:39
+101            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver"
+101-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:82:13-97
+102            android:exported="false" />
+102-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:83:13-37
+103        <receiver
+103-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:84:9-93:20
+104            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver"
+104-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:85:13-101
+105            android:exported="true" >
+105-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:86:13-36
+106            <intent-filter>
+106-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:87:13-92:29
+107                <action android:name="android.intent.action.BOOT_COMPLETED" />
+107-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:54:17-78
+107-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:54:25-76
+108                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+108-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:55:17-83
+108-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:55:25-81
+109                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+109-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:56:17-81
+109-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:56:25-79
+110                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+110-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:91:17-81
+110-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:91:25-79
+111            </intent-filter>
+112        </receiver>
+113
+114        <!-- Foreground service for notifications -->
+115        <service
+115-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:96:9-99:43
+116            android:name="com.dexterous.flutterlocalnotifications.ForegroundService"
+116-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:97:13-85
+117            android:exported="false"
+117-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:98:13-37
+118            android:stopWithTask="false" />
+118-->C:\Users\next nout\Desktop\kotiba-apk\kotiba_ai\android\app\src\main\AndroidManifest.xml:99:13-41
+119
+120        <uses-library
+120-->[androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+121            android:name="androidx.window.extensions"
+121-->[androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+122            android:required="false" />
+122-->[androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+123        <uses-library
+123-->[androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+124            android:name="androidx.window.sidecar"
+124-->[androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+125            android:required="false" />
+125-->[androidx.window:window:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\04ebb6ba5b37b1e486e1764bcd6e36ab\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+126
+127        <provider
+127-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+128            android:name="androidx.startup.InitializationProvider"
+128-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+129            android:authorities="com.kotiba.kotiba_ai.debug.androidx-startup"
+129-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+130            android:exported="false" >
+130-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+131            <meta-data
+131-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+132                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+132-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+133                android:value="androidx.startup" />
+133-->[androidx.emoji2:emoji2:1.2.0] C:\Users\next nout\.gradle\caches\transforms-3\11740ccf659373fd34c50f1ba3a406a0\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+134            <meta-data
+134-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+135                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+135-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+136                android:value="androidx.startup" />
+136-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\next nout\.gradle\caches\transforms-3\1c2fce8410492ca77690e9329cc67498\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+137            <meta-data
+137-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+138                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+139                android:value="androidx.startup" />
+139-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+140        </provider>
+141
+142        <receiver
+142-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+143            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+143-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+144            android:directBootAware="false"
+144-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+145            android:enabled="true"
+145-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+146            android:exported="true"
+146-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+147            android:permission="android.permission.DUMP" >
+147-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+148            <intent-filter>
+148-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+149                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+149-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+149-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+150            </intent-filter>
+151            <intent-filter>
+151-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+152                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+152-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+152-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+153            </intent-filter>
+154            <intent-filter>
+154-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+155                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+155-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+155-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+156            </intent-filter>
+157            <intent-filter>
+157-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+158                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+158-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+158-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\next nout\.gradle\caches\transforms-3\1d9d527127e56df40ff86d5ac783c7e4\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+159            </intent-filter>
+160        </receiver>
+161    </application>
+162
+163</manifest>

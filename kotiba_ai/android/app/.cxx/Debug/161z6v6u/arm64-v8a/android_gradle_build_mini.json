@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "C:\\Users\\next nout\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\groovy\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\next nout\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\next nout\\Desktop\\kotiba-apk\\kotiba_ai\\android\\app\\.cxx\\Debug\\161z6v6u\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\next nout\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\next nout\\Desktop\\kotiba-apk\\kotiba_ai\\android\\app\\.cxx\\Debug\\161z6v6u\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

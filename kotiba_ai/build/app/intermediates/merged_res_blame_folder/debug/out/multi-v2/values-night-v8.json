@@ -1,0 +1,37 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.kotiba.kotiba_ai.app-mergeDebugResources-45:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\next nout\\.gradle\\caches\\transforms-3\\c19ca7efaa65d91043068230b545af39\\transformed\\appcompat-1.6.1\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "8,9,10,11,12,13,14,15",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "396,466,550,634,730,832,934,1028",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "461,545,629,725,827,929,1023,1112"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\next nout\\Desktop\\kotiba-apk\\kotiba_ai\\android\\app\\src\\main\\res\\values-night\\styles.xml",
+                    "from": {
+                        "startLines": "2,5",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,227",
+                        "endLines": "4,7",
+                        "endColumns": "12,12",
+                        "endOffsets": "222,391"
+                    }
+                }
+            ]
+        }
+    ]
+}

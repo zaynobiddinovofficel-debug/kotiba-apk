@@ -1,0 +1,1 @@
+ C:\\Users\\next\ nout\\Desktop\\kotiba-apk\\kotiba_ai\\.dart_tool\\flutter_build\\1fd64e90833409e90a10536998843185\\native_assets.json: 
