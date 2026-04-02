@@ -49,4 +49,10 @@ class ReminderDao {
         .get();
     return results.isEmpty ? null : results.first;
   }
+
+  Future<Reminder?> getById(int id) async {
+    final results =
+        await (_db.select(_db.reminders)..where((r) => r.id.equals(id))).get();
+    return results.isEmpty ? null : results.first;
+  }
 }

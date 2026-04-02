@@ -14,6 +14,7 @@ Future<void> main() async {
 
   // Request permissions
   await _requestPermissions();
+  await NotificationService().requestPermission();
 
   runApp(
     const ProviderScope(

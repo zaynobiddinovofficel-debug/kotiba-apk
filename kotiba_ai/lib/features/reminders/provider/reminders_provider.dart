@@ -1,9 +1,19 @@
+import 'dart:async';
+
 import 'package:drift/drift.dart' show Value;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../../../core/database/app_database.dart';
 import '../../../core/services/alarm_service.dart';
+import '../../../core/services/daily_digest_service.dart';
+import '../../../core/services/notification_service.dart';
+import '../../dashboard/provider/dashboard_provider.dart';
 import '../data/reminder_dao.dart';
+import '../services/backend_tasks_service.dart';
+import '../services/foreground_reminder_coordinator.dart';
+import '../services/reminder_backend_sync_service.dart';
+import '../services/reminder_lifecycle_service.dart';
+import '../services/reminder_task_link_store.dart';
 
 part 'reminders_provider.g.dart';
 
@@ -24,8 +34,58 @@ final alarmServiceProvider = Provider<AlarmService>((ref) {
   return AlarmService();
 });
 
+final notificationServiceProvider = Provider<NotificationService>((ref) {
+  return NotificationService();
+});
+
+final reminderTaskLinkStoreProvider = Provider<ReminderTaskLinkStore>((ref) {
+  return ReminderTaskLinkStore();
+});
+
+final backendTasksServiceProvider = Provider<BackendTasksService>((ref) {
+  return BackendTasksService();
+});
+
+final reminderLifecycleServiceProvider = Provider<ReminderLifecycleService>((
+  ref,
+) {
+  return ReminderLifecycleService(
+    reminderDao: ref.watch(reminderDaoProvider),
+    alarmService: ref.watch(alarmServiceProvider),
+    notificationService: ref.watch(notificationServiceProvider),
+    backendTasksService: ref.watch(backendTasksServiceProvider),
+    linkStore: ref.watch(reminderTaskLinkStoreProvider),
+  );
+});
+
+final reminderBackendSyncServiceProvider = Provider<ReminderBackendSyncService>(
+  (ref) {
+    return ReminderBackendSyncService(
+      reminderDao: ref.watch(reminderDaoProvider),
+      alarmService: ref.watch(alarmServiceProvider),
+      notificationService: ref.watch(notificationServiceProvider),
+      backendTasksService: ref.watch(backendTasksServiceProvider),
+      linkStore: ref.watch(reminderTaskLinkStoreProvider),
+    );
+  },
+);
+
+final foregroundReminderCoordinatorProvider =
+    Provider<ForegroundReminderCoordinator>((ref) {
+  final coordinator = ForegroundReminderCoordinator(
+    notificationService: ref.watch(notificationServiceProvider),
+  );
+  ref.onDispose(coordinator.dispose);
+  return coordinator;
+});
+
 // --- Reminders Stream Provider ---
 final remindersStreamProvider = StreamProvider<List<Reminder>>((ref) {
+  Future.microtask(() async {
+    try {
+      await ref.read(reminderBackendSyncServiceProvider).syncFromBackend();
+    } catch (_) {}
+  });
   return ref.watch(reminderDaoProvider).watchAll();
 });
 
@@ -50,8 +110,7 @@ class RemindersNotifier extends _$RemindersNotifier {
     bool isRepeating = false,
     String? repeatType,
   }) async {
-    final dao = ref.read(reminderDaoProvider);
-    final alarmService = ref.read(alarmServiceProvider);
+    final lifecycle = ref.read(reminderLifecycleServiceProvider);
     final alarmId = DateTime.now().millisecondsSinceEpoch % 2147483647;
 
     final companion = RemindersCompanion.insert(
@@ -64,36 +123,37 @@ class RemindersNotifier extends _$RemindersNotifier {
     );
 
     try {
-      await dao.insert(companion);
-      if (scheduledAt.isAfter(DateTime.now())) {
-        await alarmService.scheduleAlarm(
-          alarmId: alarmId,
-          scheduledAt: scheduledAt,
-          title: title,
-        );
-      }
+      await lifecycle.createReminder(companion);
+      ref.invalidate(dashboardSummaryProvider);
+      unawaited(
+        ref.read(dailyDigestServiceProvider).refreshAndScheduleDigests(),
+      );
     } catch (e, st) {
       state = AsyncError(e, st);
     }
   }
 
   Future<void> deleteReminder(Reminder reminder) async {
-    final dao = ref.read(reminderDaoProvider);
-    final alarmService = ref.read(alarmServiceProvider);
+    final lifecycle = ref.read(reminderLifecycleServiceProvider);
     try {
-      await dao.delete(reminder.id);
-      await alarmService.cancelAlarm(reminder.alarmId);
+      await lifecycle.deleteReminder(reminder);
+      ref.invalidate(dashboardSummaryProvider);
+      unawaited(
+        ref.read(dailyDigestServiceProvider).refreshAndScheduleDigests(),
+      );
     } catch (e, st) {
       state = AsyncError(e, st);
     }
   }
 
   Future<void> markCompleted(Reminder reminder) async {
-    final dao = ref.read(reminderDaoProvider);
-    final alarmService = ref.read(alarmServiceProvider);
+    final lifecycle = ref.read(reminderLifecycleServiceProvider);
     try {
-      await dao.markCompleted(reminder.id);
-      await alarmService.cancelAlarm(reminder.alarmId);
+      await lifecycle.markCompleted(reminder);
+      ref.invalidate(dashboardSummaryProvider);
+      unawaited(
+        ref.read(dailyDigestServiceProvider).refreshAndScheduleDigests(),
+      );
     } catch (e, st) {
       state = AsyncError(e, st);
     }

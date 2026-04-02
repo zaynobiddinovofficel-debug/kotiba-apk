@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../core/theme/app_colors.dart';
+
 import '../../../core/constants/app_constants.dart';
-import '../provider/voice_provider.dart';
+import '../../../core/services/ai_service.dart';
+import '../../../core/theme/app_colors.dart';
+import '../../journal/provider/journal_provider.dart';
 import '../../reminders/provider/reminders_provider.dart';
+import '../provider/voice_provider.dart';
 
 class VoiceScreen extends ConsumerStatefulWidget {
   const VoiceScreen({super.key});
@@ -57,12 +60,39 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
     final voiceState = ref.read(voiceNotifierProvider);
     if (voiceState.suggestion == null && voiceState.transcript.isEmpty) return;
 
-    final title = (voiceState.suggestion?.title.isNotEmpty == true)
-        ? voiceState.suggestion!.title
+    final suggestion = voiceState.suggestion;
+    final isNoteSuggestion =
+        suggestion?.entityType == 'note' || suggestion?.intent == 'note';
+    final title = (suggestion?.title.isNotEmpty == true)
+        ? suggestion!.title
         : voiceState.transcript;
-    final category =
-        voiceState.suggestion?.category ?? AppConstants.categoryPersonal;
 
+    if (isNoteSuggestion) {
+      if (suggestion?.persistedRemotely == true &&
+          (suggestion?.backendNoteId?.isNotEmpty ?? false)) {
+        await refreshJournal(ref);
+      } else {
+        final noteBody = (suggestion?.noteBody?.isNotEmpty ?? false)
+            ? suggestion!.noteBody!
+            : voiceState.transcript;
+
+        await ref.read(notesServiceProvider).createNote({
+          'title': title.isEmpty ? 'Kundalik' : title,
+          'body': noteBody,
+        });
+        await refreshJournal(ref);
+      }
+
+      ref.read(voiceNotifierProvider.notifier).reset();
+      if (!mounted) return;
+      Navigator.of(context).pop();
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Kundalik saqlandi!')),
+      );
+      return;
+    }
+
+    final category = suggestion?.category ?? AppConstants.categoryPersonal;
     final scheduledAt = DateTime(
       _selectedDate.year,
       _selectedDate.month,
@@ -71,17 +101,57 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
       _selectedTime.minute,
     );
 
-    await ref.read(remindersNotifierProvider.notifier).addReminder(
-          title: title,
-          category: category,
-          scheduledAt: scheduledAt,
+    if (suggestion?.persistedRemotely == true &&
+        (suggestion?.backendTaskId?.isNotEmpty ?? false)) {
+      final taskId = suggestion!.backendTaskId!;
+      final desiredUtc = scheduledAt.toUtc().toIso8601String();
+      final originalScheduledAt = _suggestedDateTime(suggestion);
+      final scheduleChanged = originalScheduledAt.year != scheduledAt.year ||
+          originalScheduledAt.month != scheduledAt.month ||
+          originalScheduledAt.day != scheduledAt.day ||
+          originalScheduledAt.hour != scheduledAt.hour ||
+          originalScheduledAt.minute != scheduledAt.minute;
+
+      if (scheduleChanged) {
+        await ref.read(backendTasksServiceProvider).updateTask(
+          taskId,
+          {
+            'scheduleAt': desiredUtc,
+            'dueAt': desiredUtc,
+            'reminderAt': desiredUtc,
+          },
         );
+      }
+
+      await ref.read(reminderBackendSyncServiceProvider).syncFromBackend();
+    } else {
+      await ref.read(remindersNotifierProvider.notifier).addReminder(
+            title: title,
+            category: category,
+            scheduledAt: scheduledAt,
+            isRepeating: suggestion?.isRepeating ?? false,
+            repeatType: suggestion?.repeatType,
+          );
+    }
 
     ref.read(voiceNotifierProvider.notifier).reset();
     if (!mounted) return;
     Navigator.of(context).pop();
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(content: Text('Eslatma saqlandi!')),
+    );
+  }
+
+  DateTime _suggestedDateTime(AiSuggestion suggestion) {
+    final baseDate = DateTime.now().add(
+      Duration(days: suggestion.suggestedDayOffset),
+    );
+    return DateTime(
+      baseDate.year,
+      baseDate.month,
+      baseDate.day,
+      suggestion.suggestedHour,
+      suggestion.suggestedMinute,
     );
   }
 
@@ -93,12 +163,39 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
     final isDone = voiceState.status == VoiceStatus.done;
     final isError = voiceState.status == VoiceStatus.error;
     final hasContent = isDone || voiceState.transcript.isNotEmpty;
+    final isNoteSuggestion = voiceState.suggestion?.entityType == 'note' ||
+        voiceState.suggestion?.intent == 'note';
+    final statusTitle = _statusTitle(
+      isRecording: isRecording,
+      isProcessing: isProcessing,
+      isDone: isDone,
+      isError: isError,
+      isNoteSuggestion: isNoteSuggestion,
+    );
+    final statusBody = _statusBody(
+      isRecording: isRecording,
+      isProcessing: isProcessing,
+      isDone: isDone,
+      isError: isError,
+      isNoteSuggestion: isNoteSuggestion,
+      suggestion: voiceState.suggestion,
+    );
 
-    // Apply AI suggestion to time picker if suggestion just arrived
-    if (isDone && voiceState.suggestion != null && !_timeWasSetByAi) {
+    if (isDone &&
+        voiceState.suggestion != null &&
+        !isNoteSuggestion &&
+        !_timeWasSetByAi) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) {
+          final baseDate = DateTime.now().add(
+            Duration(days: voiceState.suggestion!.suggestedDayOffset),
+          );
           setState(() {
+            _selectedDate = DateTime(
+              baseDate.year,
+              baseDate.month,
+              baseDate.day,
+            );
             _selectedTime = TimeOfDay(
               hour: voiceState.suggestion!.suggestedHour,
               minute: voiceState.suggestion!.suggestedMinute,
@@ -111,7 +208,7 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Ovozli eslatma'),
+        title: const Text('Kotiba'),
         leading: IconButton(
           icon: const Icon(Icons.close_rounded),
           onPressed: () {
@@ -125,8 +222,6 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
         child: Column(
           children: [
             const SizedBox(height: 20),
-
-            // Mic button with pulse animation
             GestureDetector(
               onTap: isProcessing
                   ? null
@@ -148,16 +243,15 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
                   return Stack(
                     alignment: Alignment.center,
                     children: [
-                      // Ripple ring
                       Container(
                         width: 140,
                         height: 140,
                         decoration: BoxDecoration(
                           shape: BoxShape.circle,
-                          color: AppColors.warmPrimary.withOpacity(rippleOpacity),
+                          color:
+                              AppColors.warmPrimary.withOpacity(rippleOpacity),
                         ),
                       ),
-                      // Main button
                       Transform.scale(
                         scale: scale,
                         child: Container(
@@ -198,26 +292,16 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
                 },
               ),
             ),
-
             const SizedBox(height: 24),
-
-            // Status label
             Text(
-              isRecording
-                  ? 'Gapiring...'
-                  : isProcessing
-                      ? 'Qayta ishlanmoqda...'
-                      : isDone
-                          ? 'Tayyor!'
-                          : isError
-                              ? 'Xato yuz berdi'
-                              : 'Tugmani bosib gapiring',
+              statusTitle,
               style: TextStyle(
-                color: isError ? Colors.red : AppColors.warmMuted,
-                fontSize: 16,
+                color: isError ? Colors.red : AppColors.warmText,
+                fontSize: 18,
+                fontWeight: FontWeight.w700,
               ),
+              textAlign: TextAlign.center,
             ),
-
             if (isError && voiceState.error != null) ...[
               const SizedBox(height: 8),
               Text(
@@ -226,99 +310,33 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
                 textAlign: TextAlign.center,
               ),
             ],
-
             const SizedBox(height: 24),
-
-            // Transcript box
-            if (voiceState.transcript.isNotEmpty)
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(16),
-                decoration: BoxDecoration(
-                  color: AppColors.warmCard,
-                  borderRadius: BorderRadius.circular(16),
-                  border: Border.all(color: AppColors.warmBorder),
-                ),
-                child: Text(
-                  voiceState.transcript,
-                  style: const TextStyle(
-                    color: AppColors.warmText,
-                    fontSize: 15,
-                    height: 1.5,
-                  ),
-                ),
-              ),
-
-            if (voiceState.transcript.isNotEmpty) const SizedBox(height: 16),
-
-            // AI suggestion card
+            _VoicePresenceCard(
+              isRecording: isRecording,
+              isProcessing: isProcessing,
+              isDone: isDone,
+              isError: isError,
+              body: statusBody,
+            ),
+            const SizedBox(height: 16),
             if (voiceState.suggestion != null)
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(16),
-                decoration: BoxDecoration(
-                  color: AppColors.warmPrimaryLight,
-                  borderRadius: BorderRadius.circular(16),
-                  border: Border.all(color: AppColors.warmBorder),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: const [
-                        Icon(Icons.auto_awesome_rounded,
-                            color: AppColors.warmPrimary, size: 16),
-                        SizedBox(width: 6),
-                        Text(
-                          'AI taklif',
-                          style: TextStyle(
-                            color: AppColors.warmPrimary,
-                            fontWeight: FontWeight.w600,
-                            fontSize: 13,
-                          ),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 10),
-                    Text(
-                      voiceState.suggestion!.title,
-                      style: const TextStyle(
-                        color: AppColors.warmText,
-                        fontWeight: FontWeight.w600,
-                        fontSize: 15,
-                      ),
-                    ),
-                    const SizedBox(height: 6),
-                    Text(
-                      '${_categoryLabel(voiceState.suggestion!.category)}  •  '
-                      '${voiceState.suggestion!.suggestedHour.toString().padLeft(2, '0')}'
-                      ':${voiceState.suggestion!.suggestedMinute.toString().padLeft(2, '0')}',
-                      style: const TextStyle(
-                        color: AppColors.warmMuted,
-                        fontSize: 13,
-                      ),
-                    ),
-                  ],
-                ),
+              _SuggestionSummaryCard(
+                suggestion: voiceState.suggestion!,
+                isNoteSuggestion: isNoteSuggestion,
+                categoryLabelBuilder: _categoryLabel,
               ),
-
             const Spacer(),
-
-            // Date/Time picker
-            if (hasContent && !isProcessing)
+            if (hasContent && !isProcessing && !isNoteSuggestion)
               OutlinedButton.icon(
                 onPressed: () => _pickDateTime(context),
                 icon: const Icon(Icons.calendar_today_rounded, size: 16),
                 label: Text(
                   '${_selectedDate.day}.${_selectedDate.month}.${_selectedDate.year}'
-                  '  ${_selectedTime.hour.toString().padLeft(2, '0')}'
-                  ':${_selectedTime.minute.toString().padLeft(2, '0')}',
+                  '  ${_selectedTime.hour.toString().padLeft(2, '0')}:'
+                  '${_selectedTime.minute.toString().padLeft(2, '0')}',
                 ),
               ),
-
             const SizedBox(height: 16),
-
-            // Action buttons
             if (hasContent && !isProcessing)
               Row(
                 children: [
@@ -340,7 +358,6 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
                   ),
                 ],
               ),
-
             const SizedBox(height: 16),
           ],
         ),
@@ -359,5 +376,196 @@ class _VoiceScreenState extends ConsumerState<VoiceScreen>
       default:
         return category;
     }
+  }
+
+  String _statusTitle({
+    required bool isRecording,
+    required bool isProcessing,
+    required bool isDone,
+    required bool isError,
+    required bool isNoteSuggestion,
+  }) {
+    if (isRecording) {
+      return 'Lola tinglayapti';
+    }
+    if (isProcessing) {
+      return 'Lola tushunyapti';
+    }
+    if (isDone) {
+      return isNoteSuggestion ? 'Kundalik yozuvi tayyor' : 'Vazifa tayyor';
+    }
+    if (isError) {
+      return 'Lola bu safar tushunmadi';
+    }
+    return 'Mikrofonga bosib gapiring';
+  }
+
+  String _statusBody({
+    required bool isRecording,
+    required bool isProcessing,
+    required bool isDone,
+    required bool isError,
+    required bool isNoteSuggestion,
+    required AiSuggestion? suggestion,
+  }) {
+    if (isRecording) {
+      return 'Gapingiz tugagach, tugmani yana bir marta bosing.';
+    }
+    if (isProcessing) {
+      return 'Aytganingizdan vazifa yoki kundalik yozuvini tayyorlayapman.';
+    }
+    if (isDone) {
+      final assistantReply = suggestion?.assistantReply?.trim() ?? '';
+      if (assistantReply.isNotEmpty) {
+        return assistantReply;
+      }
+      return isNoteSuggestion
+          ? 'Lola yozuvni saqlashga tayyorlab qo‘ydi.'
+          : 'Lola eslatmani saqlashga tayyorlab qo‘ydi.';
+    }
+    if (isError) {
+      return 'Qaytadan sekinroq aytsangiz, yaxshiroq tushunib olaman.';
+    }
+    return 'Kotiba AI sizni ovoz orqali tushunadi va kerakli vazifani tayyorlaydi.';
+  }
+}
+
+class _VoicePresenceCard extends StatelessWidget {
+  const _VoicePresenceCard({
+    required this.isRecording,
+    required this.isProcessing,
+    required this.isDone,
+    required this.isError,
+    required this.body,
+  });
+
+  final bool isRecording;
+  final bool isProcessing;
+  final bool isDone;
+  final bool isError;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    final icon = isError
+        ? Icons.error_outline_rounded
+        : isDone
+            ? Icons.check_circle_outline_rounded
+            : isProcessing
+                ? Icons.auto_awesome_rounded
+                : isRecording
+                    ? Icons.hearing_rounded
+                    : Icons.graphic_eq_rounded;
+
+    final accent = isError ? Colors.red : AppColors.warmPrimary;
+
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: AppColors.warmCard,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: AppColors.warmBorder),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: 38,
+            height: 38,
+            decoration: BoxDecoration(
+              color: AppColors.warmPrimaryLight,
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Icon(icon, color: accent, size: 20),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Text(
+              body,
+              style: const TextStyle(
+                color: AppColors.warmMuted,
+                height: 1.5,
+                fontSize: 14,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _SuggestionSummaryCard extends StatelessWidget {
+  const _SuggestionSummaryCard({
+    required this.suggestion,
+    required this.isNoteSuggestion,
+    required this.categoryLabelBuilder,
+  });
+
+  final AiSuggestion suggestion;
+  final bool isNoteSuggestion;
+  final String Function(String category) categoryLabelBuilder;
+
+  @override
+  Widget build(BuildContext context) {
+    final subtitle = isNoteSuggestion
+        ? (suggestion.noteBody?.isNotEmpty ?? false)
+            ? suggestion.noteBody!
+            : 'Kundalik yozuvi sifatida saqlanadi'
+        : '${categoryLabelBuilder(suggestion.category)}  -  '
+            '${suggestion.suggestedHour.toString().padLeft(2, '0')}:'
+            '${suggestion.suggestedMinute.toString().padLeft(2, '0')}';
+
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: AppColors.warmPrimaryLight,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: AppColors.warmBorder),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: const [
+              Icon(
+                Icons.auto_awesome_rounded,
+                color: AppColors.warmPrimary,
+                size: 16,
+              ),
+              SizedBox(width: 6),
+              Text(
+                'Lola tayyorlagani',
+                style: TextStyle(
+                  color: AppColors.warmPrimary,
+                  fontWeight: FontWeight.w600,
+                  fontSize: 13,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Text(
+            suggestion.title,
+            style: const TextStyle(
+              color: AppColors.warmText,
+              fontWeight: FontWeight.w600,
+              fontSize: 15,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            subtitle,
+            style: const TextStyle(
+              color: AppColors.warmMuted,
+              fontSize: 13,
+              height: 1.45,
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }

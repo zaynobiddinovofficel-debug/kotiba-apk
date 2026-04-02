@@ -1,10 +1,8 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 import 'package:record/record.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:connectivity_plus/connectivity_plus.dart';
-import '../../../core/services/stt_service.dart';
 import '../../../core/services/ai_service.dart';
+import '../services/voice_flow_service.dart';
 
 part 'voice_provider.g.dart';
 
@@ -14,12 +12,14 @@ class VoiceState {
   final VoiceStatus status;
   final String transcript;
   final AiSuggestion? suggestion;
+  final String assistantReply;
   final String? error;
 
   const VoiceState({
     this.status = VoiceStatus.idle,
     this.transcript = '',
     this.suggestion,
+    this.assistantReply = '',
     this.error,
   });
 
@@ -27,12 +27,14 @@ class VoiceState {
     VoiceStatus? status,
     String? transcript,
     AiSuggestion? suggestion,
+    String? assistantReply,
     String? error,
   }) {
     return VoiceState(
       status: status ?? this.status,
       transcript: transcript ?? this.transcript,
       suggestion: suggestion ?? this.suggestion,
+      assistantReply: assistantReply ?? this.assistantReply,
       error: error ?? this.error,
     );
   }
@@ -41,10 +43,12 @@ class VoiceState {
 @riverpod
 class VoiceNotifier extends _$VoiceNotifier {
   AudioRecorder? _recorder;
+  late final VoiceFlowService _voiceFlowService;
 
   @override
   VoiceState build() {
     _recorder = AudioRecorder();
+    _voiceFlowService = VoiceFlowService();
     ref.onDispose(() {
       _recorder?.dispose();
     });
@@ -96,28 +100,13 @@ class VoiceNotifier extends _$VoiceNotifier {
         return;
       }
 
-      // Check internet
-      final connectivity = await Connectivity().checkConnectivity();
-      if (connectivity == ConnectivityResult.none) {
-        state = state.copyWith(
-          status: VoiceStatus.error,
-          error: 'Internet ulanishi yo\'q',
-        );
-        return;
-      }
-
-      final sttService = SttService();
-      final transcript = await sttService.transcribe(filePath);
-
-      state = state.copyWith(transcript: transcript);
-
-      // Get AI suggestion
-      final aiService = AiService();
-      final suggestion = await aiService.parseReminder(transcript);
+      final result = await _voiceFlowService.processRecording(filePath);
 
       state = state.copyWith(
+        transcript: result.transcript,
         status: VoiceStatus.done,
-        suggestion: suggestion,
+        suggestion: result.suggestion,
+        assistantReply: result.assistantReply,
       );
     } catch (e) {
       state = state.copyWith(

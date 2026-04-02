@@ -1,56 +1,42 @@
 import 'dart:io';
-import 'package:dio/dio.dart';
+
 import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import '../constants/app_constants.dart';
+
+import '../../features/voice/services/backend_voice_service.dart';
 
 class TtsService {
-  final _dio = Dio();
-  final _player = AudioPlayer();
+  TtsService({
+    AudioPlayer? player,
+    BackendVoiceService? backendVoiceService,
+  })  : _player = player ?? AudioPlayer(),
+        _backendVoiceService = backendVoiceService ?? BackendVoiceService();
+
+  final AudioPlayer _player;
+  final BackendVoiceService _backendVoiceService;
 
   Future<void> speak(String text) async {
-    final prefs = await SharedPreferences.getInstance();
-    final iamToken = prefs.getString(AppConstants.yandexIamToken) ?? '';
-    final folderId = prefs.getString(AppConstants.yandexFolderId) ?? '';
+    final payload = await _backendVoiceService.speak(text);
+    final bytes = payload['bytes'];
+    final mimeType = (payload['mimeType'] ?? 'audio/wav').toString();
 
-    if (iamToken.isEmpty || folderId.isEmpty) {
-      throw Exception('Yandex credentials not configured');
+    if (bytes is! List<int>) {
+      throw Exception('Audio ma\'lumoti noto\'g\'ri qaytdi');
     }
 
-    try {
-      final response = await _dio.post(
-        AppConstants.yandexTtsUrl,
-        data: {
-          'text': text,
-          'lang': 'uz-UZ',
-          'format': 'oggopus',
-          'folderId': folderId,
-        },
-        options: Options(
-          headers: {
-            'Authorization': 'Bearer $iamToken',
-            'Content-Type': 'application/x-www-form-urlencoded',
-          },
-          responseType: ResponseType.bytes,
-          receiveTimeout: const Duration(seconds: 30),
-          sendTimeout: const Duration(seconds: 15),
-        ),
-      );
-
-      if (response.statusCode == 200) {
-        final bytes = response.data as List<int>;
-        final dir = await getTemporaryDirectory();
-        final file = File('${dir.path}/tts_output.ogg');
-        await file.writeAsBytes(bytes);
-        await _player.setFilePath(file.path);
-        await _player.play();
-      } else {
-        throw Exception('TTS failed: ${response.statusCode}');
-      }
-    } on DioException catch (e) {
-      throw Exception('TTS network error: ${e.message}');
-    }
+    final extension = mimeType.contains('ogg')
+        ? 'ogg'
+        : mimeType.contains('mpeg')
+            ? 'mp3'
+            : 'wav';
+    final dir = await getTemporaryDirectory();
+    final file = File(
+      '${dir.path}/tts_${DateTime.now().millisecondsSinceEpoch}.$extension',
+    );
+    await file.writeAsBytes(bytes);
+    await _player.stop();
+    await _player.setFilePath(file.path);
+    await _player.play();
   }
 
   Future<void> dispose() async {

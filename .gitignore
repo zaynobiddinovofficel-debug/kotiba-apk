@@ -1,0 +1,37 @@
+# Flutter / Dart generated
+/kotiba_ai/.dart_tool/
+/kotiba_ai/.flutter-plugins
+/kotiba_ai/.flutter-plugins-dependencies
+/kotiba_ai/.packages
+/kotiba_ai/.pub/
+/kotiba_ai/.metadata
+/kotiba_ai/build/
+/kotiba_ai/coverage/
+/kotiba_ai/pubspec_overrides.yaml
+
+# Android generated / local-only
+/kotiba_ai/android/.gradle/
+/kotiba_ai/android/local.properties
+/kotiba_ai/android/key.properties
+/kotiba_ai/android/*.jks
+/kotiba_ai/android/*.keystore
+/kotiba_ai/android/captures/
+/kotiba_ai/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# IDE / editor
+/kotiba_ai/.idea/
+/kotiba_ai/*.iml
+/.idea/
+/.vscode/
+
+# Generated localization output
+/kotiba_ai/l10n/app_localizations.dart
+/kotiba_ai/l10n/app_localizations_en.dart
+/kotiba_ai/l10n/app_localizations_uz.dart
+
+# Logs / temporary
+*.log
+Thumbs.db
+
+# Local-only auth bootstrap
+/kotiba_ai/lib/core/auth/dev_auth_credentials.dart
